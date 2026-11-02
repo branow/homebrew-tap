@@ -6,19 +6,19 @@ cask "repomap" do
     end
   end
 
-  version "0.2.0"
+  version "0.2.1"
 
   on_macos do
-    sha256 "555cf43e7f7796670b0bbb0603df9511feabe3b4ae7d119fbbcefe2ed723d529"
+    sha256 "8c866df7c76c1d0820f2f842256365e90a7dea3b25694703a807546d99713288"
     url "https://github.com/branow/repomap/releases/download/v#{version}/repomap_#{version}_darwin_all.tar.gz"
   end
   on_linux do
     on_arm do
-      sha256 "319d5f0f6174087e60de0dcd691a94df23eb6736b7faff647e7dde00be5a4b40"
+      sha256 "279dbc7ca62780d05ac37abfc1abaaccc374a7ab7a999f12de88e25c7e2b7338"
       url "https://github.com/branow/repomap/releases/download/v#{version}/repomap_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "d10ce81b2875b0c24273efd0ca109bfa1dfefddb8483431edcc8468489c016c4"
+      sha256 "910b29e4b8d8c041da36aa468758b7dc5529712ab1f2522e9fe15dcfbf15a518"
       url "https://github.com/branow/repomap/releases/download/v#{version}/repomap_#{version}_linux_amd64.tar.gz"
     end
   end
