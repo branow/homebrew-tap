@@ -6,19 +6,19 @@ cask "dbmap" do
     end
   end
 
-  version "0.4.0"
+  version "0.4.1"
 
   on_macos do
-    sha256 "3ab2c25350559a7a8d96d2e3d6e613874bc536f17227d5480b8beefa0d14aa7e"
+    sha256 "6b6c9808e370bd13e71ca2798630d9a27955349c26118572ee2f1ffe34999c15"
     url "https://github.com/branow/dbmap/releases/download/v#{version}/dbmap_#{version}_darwin_all.tar.gz"
   end
   on_linux do
     on_arm do
-      sha256 "7579b460e9f6e918987f4227d339eed9f1cc87bd49a96da693e24cb2c744bceb"
+      sha256 "58785fa0dde84a7a71107a24eb59a0b358cf4d3f1869ed77d7011ec7e3f28432"
       url "https://github.com/branow/dbmap/releases/download/v#{version}/dbmap_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "a1fc695870160122edb9a41ccf002289fb68e83e0531538fc61fed751361d170"
+      sha256 "f2c77540b3cae3cff9f2775d29baf6202a2a01d9e73e3475dfb2f99d5f7a3658"
       url "https://github.com/branow/dbmap/releases/download/v#{version}/dbmap_#{version}_linux_amd64.tar.gz"
     end
   end
