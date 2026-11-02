@@ -6,25 +6,25 @@ cask "figma-cli" do
     end
   end
 
-  version "0.1.2"
+  version "0.1.3"
 
   on_macos do
     on_arm do
-      sha256 "02b53703e7f628d877b3c23ad189a56ea046429a147c7ae55a8650835e57eaa5"
+      sha256 "179da5cb117b685b980a2d8fc59153ef7ccb6186e3418969424fcd9b04825703"
       url "https://github.com/branow/figma-cli/releases/download/v#{version}/figma_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "b4fa7d7d280e6dc86923eb4923b1b9be52c379c75d19c95f9102f846ec2ec6a9"
+      sha256 "ef911a9d8edcbb90240736a71d17d32865dcbacbfe619029b4fa2ed2e237496b"
       url "https://github.com/branow/figma-cli/releases/download/v#{version}/figma_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "266f97467392d5120afde36b9616906e5ec9be61b538f6235b66adece994b8ee"
+      sha256 "9662babc6ce718847ee1064327a97d4a00a4435309c3ec05d21fe95e6e9fa93c"
       url "https://github.com/branow/figma-cli/releases/download/v#{version}/figma_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "7efc37d549a540092ef23b54993e01066fed14c0300bce48b5db53856a0c91c3"
+      sha256 "778b36da563254f2c8d2fde4de1aabec6a8f4fea98698fea3974466b0fd3cf14"
       url "https://github.com/branow/figma-cli/releases/download/v#{version}/figma_#{version}_linux_amd64.tar.gz"
     end
   end
