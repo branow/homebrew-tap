@@ -6,25 +6,25 @@ cask "atl" do
     end
   end
 
-  version "0.3.1"
+  version "0.4.0"
 
   on_macos do
     on_arm do
-      sha256 "ea93071511421f5fbb57d666b454683a274336939bfc3057b6217ea363a93174"
+      sha256 "4e887f48b479bc2d57b8842027585fe0777652801900056fe9c6309fa28f91da"
       url "https://github.com/branow/atlassian-cli/releases/download/v#{version}/atl_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "7472ce9dc4d0542060cd0439becd40e56eb676ace40772ec6dc5093e5dca4712"
+      sha256 "74540de9f66bf3d529226704454521a69b6a64ada8d6b5dd8d253d2de75aae16"
       url "https://github.com/branow/atlassian-cli/releases/download/v#{version}/atl_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "95076cd063c4a3bde2d2c3c1048ee0736f03a03dcef76b0180cdb671be23ac2a"
+      sha256 "212bd655329f5edb573daeaa534a02d778a8add9323f87f5510252e6f2e8c821"
       url "https://github.com/branow/atlassian-cli/releases/download/v#{version}/atl_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "bc5a43c45bae0a726e06593fffdf74c820704c9dd73fdc6eabe5af8980630b2e"
+      sha256 "9ac6312201fd59af8f44bc1d6a04ecc95a37be2e111495b01939bd3a6f33cd2f"
       url "https://github.com/branow/atlassian-cli/releases/download/v#{version}/atl_#{version}_linux_amd64.tar.gz"
     end
   end
@@ -39,5 +39,5 @@ cask "atl" do
 
   binary "atl"
 
-  # No zap stanza required
+  zap :not_required
 end
